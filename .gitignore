@@ -1,5 +1,4 @@
-# Large data files (exceed GitHub's 100MB limit)
-top-packages.json
+# Large data files are tracked via Git LFS (see .gitattributes)
 
 # Node modules - should always be excluded from git
 node_modules/
